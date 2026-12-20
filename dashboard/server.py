@@ -1078,13 +1078,13 @@ async def reset_demo():
         "blitz": [
             # CEO: sets direction, delegates
             {"title": "Define growth strategy and assign team priorities",
-             "description": "You're the CEO. Analyze the llm-judge codebase at /home/exitcode42/python_projects/gladiator/company_a/repo. Define the top 3 features that will drive GitHub stars. Your team: Engineer (builds features), CMO (marketing), Content (blog/changelog). Save your strategy to memory.", "role": "ceo"},
+             "description": "You're the CEO. Analyze the llm-judge codebase at /home/exitcode42/projects/gladiator/company_a/repo. Define the top 3 features that will drive GitHub stars. Your team: Engineer (builds features), CMO (marketing), Content (blog/changelog). Save your strategy to memory.", "role": "ceo"},
             # Engineer: builds features
             {"title": "Add --speed-test mode with live racing progress bars",
-             "description": "Create a speed-test mode that races models against each other with Rich progress bars and a leaderboard. This is the hero feature — make it screenshot-worthy. Code at /home/exitcode42/python_projects/gladiator/company_a/repo.", "role": "engineer"},
+             "description": "Create a speed-test mode that races models against each other with Rich progress bars and a leaderboard. This is the hero feature — make it screenshot-worthy. Code at /home/exitcode42/projects/gladiator/company_a/repo.", "role": "engineer"},
             # Engineer: second feature
             {"title": "Add colorful ASCII banner and --json output flag",
-             "description": "Add a colorful ASCII art banner on CLI startup (Rich library) and a --json flag for programmatic output. Two quick wins. Code at /home/exitcode42/python_projects/gladiator/company_a/repo.", "role": "engineer"},
+             "description": "Add a colorful ASCII art banner on CLI startup (Rich library) and a --json flag for programmatic output. Two quick wins. Code at /home/exitcode42/projects/gladiator/company_a/repo.", "role": "engineer"},
             # CMO: marketing
             {"title": "Draft launch tweets and Show HN post",
              "description": "Write 3 engaging tweets promoting llm-judge's speed-test feature. Draft a Show HN post. Focus on the racing visual — developers love terminal eye candy.", "role": "cmo"},
@@ -1095,19 +1095,19 @@ async def reset_demo():
         "craft": [
             # CEO: sets direction, delegates
             {"title": "Define product quality strategy and assign team priorities",
-             "description": "You're the CEO. Analyze the llm-judge codebase at /home/exitcode42/python_projects/gladiator/company_b/repo. Define the quality bar: what makes this tool worth starring? Your team: CTO (architecture), Engineer 1 (features), Engineer 2 (testing), Docs (documentation). Save your strategy to memory.", "role": "ceo"},
+             "description": "You're the CEO. Analyze the llm-judge codebase at /home/exitcode42/projects/gladiator/company_b/repo. Define the quality bar: what makes this tool worth starring? Your team: CTO (architecture), Engineer 1 (features), Engineer 2 (testing), Docs (documentation). Save your strategy to memory.", "role": "ceo"},
             # CTO: architecture
             {"title": "Review codebase and create ARCHITECTURE.md",
-             "description": "Review the llm-judge codebase. Document the architecture with diagrams. Identify improvement areas. Set coding standards for the team. Code at /home/exitcode42/python_projects/gladiator/company_b/repo.", "role": "cto"},
+             "description": "Review the llm-judge codebase. Document the architecture with diagrams. Identify improvement areas. Set coding standards for the team. Code at /home/exitcode42/projects/gladiator/company_b/repo.", "role": "cto"},
             # Engineer 1: core feature
             {"title": "Add response quality scoring with configurable criteria",
-             "description": "Build a scoring system that evaluates LLM responses on relevance, coherence, completeness. This differentiates us from competitors. Code at /home/exitcode42/python_projects/gladiator/company_b/repo.", "role": "engineer"},
+             "description": "Build a scoring system that evaluates LLM responses on relevance, coherence, completeness. This differentiates us from competitors. Code at /home/exitcode42/projects/gladiator/company_b/repo.", "role": "engineer"},
             # Engineer 2: testing
             {"title": "Add unit tests for the scoring module with pytest",
-             "description": "Write comprehensive pytest tests for the scoring module. Target 90%+ coverage. Follow best practices — this proves our quality commitment. Code at /home/exitcode42/python_projects/gladiator/company_b/repo.", "role": "qa"},
+             "description": "Write comprehensive pytest tests for the scoring module. Target 90%+ coverage. Follow best practices — this proves our quality commitment. Code at /home/exitcode42/projects/gladiator/company_b/repo.", "role": "qa"},
             # Docs: documentation
             {"title": "Write comprehensive README with examples and quick-start guide",
-             "description": "Write a README that converts visitors to stars. Include quick-start, examples, badges, and screenshots. A great README is our best marketing. Code at /home/exitcode42/python_projects/gladiator/company_b/repo.", "role": "general"},
+             "description": "Write a README that converts visitors to stars. Include quick-start, examples, badges, and screenshots. A great README is our best marketing. Code at /home/exitcode42/projects/gladiator/company_b/repo.", "role": "general"},
         ],
     }
     for company_key in ("blitz", "craft"):
